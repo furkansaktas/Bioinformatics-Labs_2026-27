@@ -7,7 +7,7 @@ Slides a 30-base window along a DNA sequence, computes the C+G% and the informat
 | File | Description |
 |---|---|
 | `lab8_promoter_patterns.py` | Pattern generator |
-| `Lab8_ex1.py` | Pattern generator |
+| `Lab8_ex1.py` | Needleman Wunsch alignment |
 
 ## Requirements
 
